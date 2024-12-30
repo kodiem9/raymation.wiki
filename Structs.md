@@ -41,6 +41,8 @@ This is what you need if you want to add animations that depend on the .xml file
 The **animation** holds all the positions and offsets of each individual frame. First you have to type the name of the animation and then a frame. After that you'll get to **FrameXML** that is mentioned at the top.
 
 This structure already consists of properties and the full texture *(REMEMBER THAT IT DOESN'T CONTAIN AN ACTUAL TEXTURE (Texture2D))*
+
+*(THE REST WILL BE DOCUMENTED SOON)*
 ```cpp
 struct TextureXML {
     // Even though it is named TextureXML, it does not contain a texture! You have to seperately have a Texture2D!
