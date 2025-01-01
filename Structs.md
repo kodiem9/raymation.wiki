@@ -42,10 +42,27 @@ The **animation** holds all the positions and offsets of each individual frame. 
 
 This structure already consists of properties and the full texture *(REMEMBER THAT IT DOESN'T CONTAIN AN ACTUAL TEXTURE (Texture2D))*
 
-*(THE REST WILL BE DOCUMENTED SOON)*
+**Private members**:
+
+`name` the name of the animation.
+
+`tick` the amount of time that passed since last frame.
+
+`delay` the amount of time to wait before playing the next frame.
+
+`fps` the fps of the animation.
+
+`lastFrame` the last/final frame to play on the animation (when the frame reaches lastFrame, the frame sets back to 0).
+
+`flipH/flipV` if true, the texture will be flipped horizontally/vertically.
+
+`animationFinished` checks if the animation finished playing (when used the PlayAnimation function with `once` set to true).
+
+`updateFrame` triggered when frame is equal to lastFrame, determines when to set the frame to 0.
+
 ```cpp
 struct TextureXML {
-    // Even though it is named TextureXML, it does not contain a texture! You have to seperately have a Texture2D!
+    // Even though it is named TextureXML, it does not contain a texture! You have to separately have a Texture2D!
     std::unordered_map<std::string, std::vector<FrameXML>> animation;
     FullTexture texture;
     PropertiesXML properties;
